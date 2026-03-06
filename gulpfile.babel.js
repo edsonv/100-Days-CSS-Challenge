@@ -26,7 +26,8 @@ export const serve = (done) => {
     server: {
       baseDir: 'dist/'
     },
-    port: 9000
+    port: 9000,
+    host: 'localhost'
   })
   done();
 }
