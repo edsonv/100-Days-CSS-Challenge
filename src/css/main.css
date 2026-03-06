@@ -3,6 +3,7 @@
   --principal: #43389F;
   --secundario:  #4EC6CA;
   --fontColor: #FFFFFF;
+  --number-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.2);
 }
 
 .frame {
@@ -42,7 +43,7 @@
       background: var(--fontColor);
       border-radius: 3px;
       transform: rotate(50deg);
-      box-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.2);
+      box-shadow: var(--number-shadow);
     }
 
     & .one-two {
@@ -54,7 +55,7 @@
       width: 24px;
       background: var(--fontColor);
       border-radius: 3px;
-      box-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.2);
+      box-shadow: var(--number-shadow);
     }
 
     & .zero-one, & .zero-two {
@@ -67,7 +68,7 @@
       width: 100px;
       border-radius: 50%;
       border: 24px solid var(--fontColor);
-      box-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.2);
+      box-shadow: var(--number-shadow);
     }
 
     & .zero-two {
